@@ -1,0 +1,23 @@
+{
+  "Additions": [
+    "GB0003081246,919028,\"ELECO PLC          LS-,01\",Aktien Europa,Aktien Europa Select,,,,",
+    "GB00B7LHJ340,A1JZZA,PHOENIX GL.RES.CONS.LS-10,Aktien Europa,Aktien Europa Select,,,,",
+    "NL0010558797,A1W4QF,\"OCI N.V. EO 0,02\",Aktien Europa,Aktien Europa Select,,,,",
+    "CA72942L4001,A40A8Z,PLURILOCK SECURITY INC.,Aktien International,Aktien International,,,,",
+    "AT0000913942,974145,SCHOELLERBANK ETH.AKT. A,Fonds,Fonds Aktien,,,,",
+    "DE000A0RHE28,A0RHE2,WBG S.+M.DTL R,Fonds,Fonds Aktien,,,,",
+    "DE000A117YJ3,A117YJ,APO MEDICAL BALANCE R,Fonds,Fonds Aktien,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien DAX"
+    }
+  ],
+  "Deletions": [],
+  "Summary": {
+    "Additions": 7,
+    "Modifications": 1,
+    "Deletions": 0
+  }
+}
