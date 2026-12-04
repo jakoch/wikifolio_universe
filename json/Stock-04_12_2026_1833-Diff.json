@@ -1,0 +1,35 @@
+{
+  "Additions": [
+    "BE0974280126,A14NHV,BIOSENIC S.A.,Aktien Europa,Aktien Europa Select,,,,",
+    "ES0180850416,A0M2MR,\"TUBOS REUNIDOS A  EO -,02\",Aktien Europa,Aktien Europa Select,,,,",
+    "FR0014010YR7,A41H70,\"VERGNET S.A.  EO -,76\",Aktien Europa,Aktien Europa Select,,,,",
+    "GB00BZ1HLP69,A2PAFG,\"KROPZ PLC         LS-,001\",Aktien Europa,Aktien Europa Select,,,,",
+    "GRS385113006,938446,\"EVROFARMA    NAM. EO 0,88\",Aktien Europa,Aktien Europa Select,,,,",
+    "GRS488003005,A0JC7V,\"CARS MOTORCYCLES EO-,36\",Aktien Europa,Aktien Europa Select,,,,",
+    "GRS509003018,A2AC1R,PRODEA R.E.I.C. S.A.,Aktien Europa,Aktien Europa Select,,,,",
+    "IT0005611642,A40P03,BESTBE HOLDING S.P.A.,Aktien Europa,Aktien Europa Select,,,,",
+    "SE0012481570,A2PG12,EUROBATTERY MINERALS AB,Aktien Europa,Aktien Europa Select,,,,",
+    "SE0020998854,A3EXYC,MAVSHACK AB,Aktien Europa,Aktien Europa Select,,,,",
+    "CA53155T1084,A419Q5,LIBERTYSTREAM I.P. O.N.,Aktien International,Aktien International,,,,",
+    "CA76157B1067,A3DHJP,REVOLVE RENEW.POWER CORP.,Aktien International,Aktien International,,,,",
+    "CA8299085081,A1J6X0,SIRIOS RESOURCES INC. NEW,Aktien International,Aktien International,,,,",
+    "CA83086W1023,A415CZ,SKYCAP INVESTMENT HLDGS,Aktien International,Aktien International,,,,",
+    "KYG2116D1198,A2AGS2,\"CHINA HUARONG ENER.HD-,50\",Aktien International,Aktien International,,,,",
+    "US1347481020,A2PVN8,CANAAN INC SP.ADR CL.A,Aktien International,Aktien International,,,,",
+    "LU0100938306,921590,UNIASIAPACIFIC INH.NET A,Fonds,Fonds Aktien,,,,",
+    "US09073M1045,A12ENG,\"BIO-TECHNE CORP.   DL-,01\",Aktien USA,Aktien USA Select,,,,",
+    "US5207761058,860437,DISTRIBUTION SOL.GRP.DL 1,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX"
+    }
+  ],
+  "Deletions": [],
+  "Summary": {
+    "Additions": 19,
+    "Modifications": 1,
+    "Deletions": 0
+  }
+}
