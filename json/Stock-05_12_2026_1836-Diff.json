@@ -1,0 +1,28 @@
+{
+  "Additions": [
+    "AU000000HFR1,A1JT2F,HIGHFIELD RESOURCES LTD,Aktien International,Aktien International,,,,",
+    "AU000000PAR5,A12FJ4,PARADIGM BIOPHARMACEUT.,Aktien International,Aktien International,,,,",
+    "AU000000TDO8,A0MSCV,3D OIL LTD. REGISTERED SHARES O.N.,Aktien International,Aktien International,,,,",
+    "CA00036H1001,A3E1ZL,AAPKI VENTURES INC.  O.N.,Aktien International,Aktien International,,,,",
+    "CA02157V1085,A40WDC,ALTIMA ENERGY INC.,Aktien International,Aktien International,,,,",
+    "CA03967T3091,A2PV9M,ARCTIC STAR EXPLORATION,Aktien International,Aktien International,,,,",
+    "CA65341P1053,A2AEVZ,NEXOPTIC TECHNOLOGY CORP.,Aktien International,Aktien International,,,,",
+    "CA73238C1041,A2JDJM,POND TECHS HLDGS,Aktien International,Aktien International,,,,",
+    "CA75941A1012,A407W8,REKTRON GRP INC.,Aktien International,Aktien International,,,,",
+    "CA90388C1068,A3DC9V,ULTRA LITHIUM INC.,Aktien International,Aktien International,,,,",
+    "CA92539Q6040,A41BQ1,VERSES AI,Aktien International,Aktien International,,,,",
+    "US81367P2002,A3DZZ7,SECOO HLDG UNSP.ADR/5,Aktien International,Aktien International,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX"
+    }
+  ],
+  "Deletions": [],
+  "Summary": {
+    "Additions": 12,
+    "Modifications": 1,
+    "Deletions": 0
+  }
+}
