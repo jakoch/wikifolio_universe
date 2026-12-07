@@ -1,0 +1,27 @@
+{
+  "Additions": [
+    "US6289881079,A3ENR7,MYND AI INC. ADR,Aktien USA,Aktien USA Select,,,,",
+    "US87164U5083,A40MGC,\"THERIVA BIO.  DL-,001\",Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A3E00M1,A3E00M,IONOS GROUP SE NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE000A3E00M1,A3E00M,IONOS GROUP SE NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX"
+    },
+    {
+      "Original": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX"
+    }
+  ],
+  "Deletions": [
+    "US87164U6073,A42TVN,\"THERIVA BIO.  DL-,001\",Aktien USA,Aktien USA Select,,,,",
+    "CA8636641083,A42TML,STR.BRA.COR. O.N.,Aktien International,Aktien International,,,,",
+    "CA82967F1053,A42PXU,SIR.MIN.INC. O.N.,Aktien International,Aktien International,,,,",
+    "CA44917D1015,A42SBA,HYPERSCALE TEC. O.N.,Aktien International,Aktien International,,,,"
+  ],
+  "Summary": {
+    "Additions": 2,
+    "Modifications": 2,
+    "Deletions": 4
+  }
+}
