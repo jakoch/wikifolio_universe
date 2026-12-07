@@ -41,6 +41,8 @@ jobs:
         fetch-depth: 1
 
     - name: ⚙ Convert
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: |
         chmod +x ./convert.sh
         . ./convert.sh && run

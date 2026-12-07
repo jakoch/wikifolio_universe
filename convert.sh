@@ -124,6 +124,37 @@ print_status() {
   printf "%${indent_spaces}s${color}%s${nocolor}\n" "" "$status_message"
 }
 
+# Retries a command with exponential backoff.
+#
+# Arguments:
+#   $1: Maximum number of attempts.
+#   $2...: The command and its arguments to run.
+#
+# Returns:
+#   0 on the first successful attempt, 1 when all attempts failed.
+#
+# Note: progress messages go to stderr, so callers may capture stdout safely.
+retry_with_backoff() {
+  local max_attempts=$1
+  shift
+  local attempt=1
+  local delay=2
+
+  while true; do
+    if "$@"; then
+      return 0
+    fi
+    if (( attempt >= max_attempts )); then
+      return 1
+    fi
+    print_status "Attempt $attempt/$max_attempts failed. Retrying in ${delay}s..." 1 yellow >&2
+    sleep "$delay"
+    attempt=$((attempt + 1))
+    delay=$((delay * 2))
+    (( delay > 30 )) && delay=30
+  done
+}
+
 # ---------------------------------------------------------
 
 isInstalled() {
@@ -145,26 +176,69 @@ install_csvdiff() {
   sudo dpkg -i csvdiff.deb
 }
 
+# Fetches the latest WIUC version in a single attempt.
+#
+# Prints the version on stdout and returns 0, or prints nothing and returns 1.
+# Tries the GitHub API first and falls back to following the "latest release"
+# redirect, which is not subject to the API rate limit.
+_fetch_latest_wiuc_version() {
+  local response
+  local version
+  local -a auth=()
+
+  # Authenticated API requests raise the rate limit from 60 to 5000 per hour.
+  # Shared CI runner IPs frequently exhaust the unauthenticated limit.
+  if [[ -n "${GITHUB_TOKEN:-}" ]]; then
+    auth=(-H "Authorization: Bearer $GITHUB_TOKEN")
+  elif [[ -n "${GH_TOKEN:-}" ]]; then
+    auth=(-H "Authorization: Bearer $GH_TOKEN")
+  fi
+
+  if response="$(curl -sS --fail --connect-timeout 10 --max-time 60 "${auth[@]}" \
+      -H "Accept: application/vnd.github+json" \
+      https://api.github.com/repos/jakoch/wikifolio_universe_converter/releases/latest)"; then
+    # "// empty" yields an empty string (not the literal "null") when tag_name is
+    # absent, and ${version#v} strips only a leading "v" instead of chopping 2
+    # characters off unconditionally.
+    version="$(echo "$response" | jq -r '.tag_name // empty' 2>/dev/null)"
+    if [[ "$version" =~ ^v?[0-9]+(\.[0-9]+)*$ ]]; then
+      echo "${version#v}"
+      return 0
+    fi
+  fi
+
+  # Fallback: /releases/latest redirects to /releases/tag/<tag>. Taking the tag
+  # from the effective URL avoids the API (and its rate limit) entirely.
+  if response="$(curl -sS --location --head --connect-timeout 10 --max-time 60 \
+      --output /dev/null --write-out '%{url_effective}' \
+      https://github.com/jakoch/wikifolio_universe_converter/releases/latest)"; then
+    version="${response##*/}"
+    if [[ "$version" =~ ^v?[0-9]+(\.[0-9]+)*$ ]]; then
+      echo "${version#v}"
+      return 0
+    fi
+  fi
+
+  return 1
+}
+
 get_latest_wiuc_version() {
   # Fetch the latest version of Wikifolio Universe Converter from GitHub.
   # Prints the version on stdout and returns 0, or prints nothing and returns 1.
   # There is deliberately no fallback version: converter releases track the
   # database schema, so silently installing an older wiuc would write a stale
   # schema. Diagnostics go to stderr, since stdout is captured by the caller.
-  local response
-  local version
-  if response="$(curl -s --fail --retry 5 --retry-all-errors --retry-delay 1 https://api.github.com/repos/jakoch/wikifolio_universe_converter/releases/latest)"; then
-    # "// empty" yields an empty string (not the literal "null") when tag_name is
-    # absent, and ${version#v} strips only a leading "v" instead of chopping 2
-    # characters off unconditionally.
-    version="$(echo "$response" | jq -r '.tag_name // empty')"
-    if [[ -n "$version" ]]; then
-      echo "${version#v}"
-      return 0
-    fi
+  #
+  # WIUC_VERSION can be set to pin a version and skip the lookup entirely.
+  if [[ -n "${WIUC_VERSION:-}" ]]; then
+    echo "${WIUC_VERSION#v}"
+    return 0
   fi
-  echo "Failed to query the latest WIUC release from GitHub." >&2
-  return 1
+
+  if ! retry_with_backoff 5 _fetch_latest_wiuc_version; then
+    echo "Failed to query the latest WIUC release from GitHub." >&2
+    return 1
+  fi
 }
 
 install_wiuc() {
@@ -184,19 +258,47 @@ install_wiuc() {
   url="https://github.com/jakoch/wikifolio_universe_converter/releases/download/v$version/wiuc-$version-clang18-x64-linux.zip"
   echo "Download URL: $url"
 
-  # --retry-all-errors only supported by curl v7.71.0+
-  # --fail is required: without it curl exits 0 on HTTP 4xx/5xx and writes the
-  # error response into wiuc.zip, which would pass a plain existence check.
-  if ! curl --fail --retry 5 --retry-all-errors -L --output ./wiuc.zip "$url" || [[ ! -s ./wiuc.zip ]]; then
+  if ! retry_with_backoff 5 _download_wiuc "$url"; then
     print_error "❌ Download failed: ${url}" 1
-    rm -f ./wiuc.zip
     return 1
   fi
 
   mkdir -p data
-  7z e ./wiuc.zip -odata
+  if ! 7z e ./wiuc.zip -odata; then
+    print_error "❌ Could not extract WIUC from wiuc.zip" 1
+    rm -f ./wiuc.zip
+    return 1
+  fi
   rm ./wiuc.zip
   chmod +x data/wiuc
+}
+
+# Downloads and validates the WIUC release archive in a single attempt.
+#
+# Arguments:
+#   $1: The download URL.
+#
+# Returns:
+#   0 if wiuc.zip was downloaded and looks like a zip archive, 1 otherwise.
+_download_wiuc() {
+  local url=$1
+
+  rm -f ./wiuc.zip
+
+  # --retry-all-errors only supported by curl v7.71.0+
+  # --fail is required: without it curl exits 0 on HTTP 4xx/5xx and writes the
+  # error response into wiuc.zip, which would pass a plain existence check.
+  # The "PK" magic byte check rejects truncated or HTML error responses.
+  if curl -sS --fail --location --retry 3 --retry-all-errors --retry-delay 1 \
+      --connect-timeout 10 --max-time 600 \
+      --output ./wiuc.zip "$url" \
+      && [[ -s ./wiuc.zip ]] \
+      && [[ "$(head -c 2 ./wiuc.zip)" == "PK" ]]; then
+    return 0
+  fi
+
+  rm -f ./wiuc.zip
+  return 1
 }
 
 install_7zip() {
@@ -225,11 +327,12 @@ install_curl() {
 
 install() {
   install_curl
+  # jq and 7z are needed by install_wiuc (version lookup and archive extraction).
+  install_jq
+  install_7zip
   install_sqlite
   install_wiuc || return 1
-  install_7zip
   install_csvdiff
-  install_jq
 }
 
 show_infos() {
