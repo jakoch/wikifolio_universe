@@ -1,0 +1,30 @@
+{
+  "Additions": [
+    "SE0024173637,A41BED,ALLIGATOR BIOSC. AB O.N.,Aktien Europa,Aktien Europa Select,,,,",
+    "CA04682R1073,A1JYFM,ATHABASCA OIL CORP.,Aktien International,Aktien International,,,,",
+    "CA44916F1071,A415NT,HYPER BIT TECHNOLOGIES,Aktien International,Aktien International,,,,",
+    "US00130H1059,882177,\"AES CORP.          DL-,01\",Aktien USA,Aktien USA Select,,,,",
+    "US68373M1071,A2JRLX,OPERA LTD. SP.ADR/2,Aktien USA,Aktien USA Select,,,,",
+    "US75574U1016,A2N6VM,\"READY CAPITAL   DL.-,0001\",Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A3E00M1,A3E00M,IONOS GROUP SE NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000A3E00M1,A3E00M,IONOS GROUP SE NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX"
+    },
+    {
+      "Original": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX"
+    }
+  ],
+  "Deletions": [
+    "FR001401BD72,A42QCK,\"N4 GROUP     EO 0,1\",Aktien Europa,Aktien Europa Select,,,,",
+    "KYG677001078,A2JRMP,OPERA LTD.,Aktien USA,Aktien USA Select,,,,",
+    "US74766W1080,A2NB6G,QUANTUM COMPUT.INC. DL-01,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Summary": {
+    "Additions": 6,
+    "Modifications": 2,
+    "Deletions": 3
+  }
+}
