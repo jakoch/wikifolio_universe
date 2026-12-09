@@ -1,0 +1,18 @@
+{
+  "Additions": [
+    "IE000N1ZEIG9,A407NW,IMII-SP500CNPE DLA,ETFs,ETFs Nordamerika,,,,",
+    "IE000N4P5QK5,A42PFY,WAY.M.MAN.FUT.E DLA,ETFs,sonstige ETFs,,,,"
+  ],
+  "Modifications": [],
+  "Deletions": [
+    "IE000M404MN7,A42J9A,M.S.E.-M.P.W.E. DLA,ETFs,sonstige ETFs,,,,",
+    "IE000J4HQ8L0,A42J9B,M.S.E.-FU.EN.E. DLA,ETFs,sonstige ETFs,,,,",
+    "IE000HIVDLU1,A42J9C,M.S.E.-A.T.D.E. DLA,ETFs,sonstige ETFs,,,,",
+    "IE000R6NWCI1,A42J9D,M.S.E.-E.T.P.E. EOA,ETFs,sonstige ETFs,,,,"
+  ],
+  "Summary": {
+    "Additions": 2,
+    "Modifications": 0,
+    "Deletions": 4
+  }
+}
