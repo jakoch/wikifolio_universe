@@ -1,0 +1,66 @@
+{
+  "Additions": [
+    "CA73934M1095,A40MG9,POWERMAX MINERALS INC.,Aktien International,Aktien International,,,,",
+    "IE0031069721,692194,AXA ROSEN.E.A.-JP.SC.B(EO,Fonds,Fonds Aktien,,,,",
+    "LU0272942359,A0MLBE,AF-AM.F.VOL.EURO AEOADD,Fonds,Fonds Aktien,,,,",
+    "US34385P2074,A42QTS,STANDARD BIOTOOLS NEW,Aktien USA,Aktien USA Select,,,,",
+    "US52187K2006,A3EMJP,CYPHERPUNK TECHNOLOGIES,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE0007165631,716563,SARTORIUS AG VZO O.N.,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien Sonstige",
+      "Current": "DE0007165631,716563,SARTORIUS AG VZO O.N.,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien TECDAX"
+    },
+    {
+      "Original": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien DAX"
+    },
+    {
+      "Original": "DE000A0Z2ZZ5,A0Z2ZZ,FREENET AG NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000A0Z2ZZ5,A0Z2ZZ,FREENET AG NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX"
+    },
+    {
+      "Original": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX"
+    }
+  ],
+  "Deletions": [
+    "US4491091074,A2QBTD,HYLIION HLDGS CORP. CL.A,Aktien USA,Aktien USA Select,,,,",
+    "US83422N1054,A3C859,\"SOLID POWER INC. A -,0001\",Aktien USA,Aktien USA Select,,,,",
+    "BMG391041073,A42ECL,GATES INDUSTRIAL  O.N.,Aktien USA,Aktien USA Select,,,,",
+    "AU0000482465,A42J43,SCX.AI HOLDINGS LTD. O.N.,Aktien International,Aktien International,,,,",
+    "US92556W1045,A41FLN,VIA TRANSPORTATION A O.N.,Aktien USA,Aktien USA Select,,,,",
+    "GB00C0JXZ473,A42V6K,\"NAVIGATOR GAS PLC DL -,01\",Aktien USA,Aktien USA Select,,,,",
+    "CNE100007FD3,A422U3,AXERA SEMICOND. H HD 1,Aktien International,Aktien International,,,,",
+    "US75381A1088,A42B37,RARE EARTHS AMERS O.N.,Aktien USA,Aktien USA Select,,,,",
+    "US87422Q1094,A3EEZL,TALEN ENERGY CORP. NEW,Aktien USA,Aktien USA Select,,,,",
+    "KYG2137R1056,A41UKK,CHUANGXIN INDS HLDGS,Aktien International,Aktien International,,,,",
+    "US12763L1052,A3CWQ8,\"CADRE HLDGS. DL -,0001\",Aktien USA,Aktien USA Select,,,,",
+    "CA09511B1085,A421RP,BLOSSOM GOLD INC. O.N.,Aktien International,Aktien International,,,,",
+    "CNE1000081B8,A42REB,SUZHOU DONG.PR.MAN. H HD1,Aktien International,Aktien International,,,,",
+    "US45769N1054,941003,INNOVATIVE AEROSYSTEMS,Aktien USA,Aktien USA Select,,,,",
+    "US15678C1027,A40N76,CERIBELL INC.,Aktien USA,Aktien USA Select,,,,",
+    "KYG6001H1011,A40WZ4,MASTERBEEF GROUP O.N.,Aktien USA,Aktien USA Select,,,,",
+    "CA73934M2085,A42VGU,POWERMAX MINERALS INC.,Aktien International,Aktien International,,,,",
+    "CA39944P1018,A2H9YB,GROUP ELEVEN RESOURCES,Aktien International,Aktien International,,,,",
+    "US55380K1097,A3DRF4,\"M-TRON INDUSTRIES  DL-,01\",Aktien USA,Aktien USA Select,,,,",
+    "CA08986A1084,A41E4K,BIGHORN METALS CORP.,Aktien International,Aktien International,,,,",
+    "BMG0171K2008,A42KY4,ALIBABA HLTH INFO.T.HD-01,Aktien International,Aktien International,,,,",
+    "US89469J1051,A42MA8,TREELINE BIOSC.HLDGS O.N.,Aktien USA,Aktien USA Select,,,,",
+    "US5809071039,A41CV9,MCGRAW HILL INC.,Aktien USA,Aktien USA Select,,,,",
+    "US12448X2018,A3CMQV,BYRNA TECHS,Aktien USA,Aktien USA Select,,,,",
+    "KYG3730V1059,A3DVBR,FTAI AVIATION LTD.,Aktien USA,Aktien USA Select,,,,",
+    "DE000A1TNMM9,A1TNMM,CENTROTHERM INTL O.N.,Aktien Deutschland,Aktien Sonstige,,,,",
+    "JP3100350002,A14SR1,RS TECHNOLOGIES CO.LTD,Aktien International,Aktien International,,,,",
+    "KYG8068L1086,A3EQAJ,SHARKNINJA INC.,Aktien USA,Aktien USA Select,,,,",
+    "US52187K3095,A42UZZ,\"CYPHERPUNK TECHN.DL -,001\",Aktien USA,Aktien USA Select,,,,",
+    "GB00BX8KRW34,A42NWM,\"SCANCELL HLDGS    LS -,01\",Aktien Europa,Aktien Europa Select,,,,",
+    "CA39540E5002,A42NNQ,GREENPOWER MOTOR CO. NEW,Aktien USA,Aktien USA Select,,,,",
+    "US02940M1009,A42MTK,AME.SVG.BK.N.A. O.N.,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Summary": {
+    "Additions": 5,
+    "Modifications": 4,
+    "Deletions": 32
+  }
+}
