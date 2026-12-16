@@ -1,0 +1,22 @@
+{
+  "ETF": {
+    "Additions": 3,
+    "Modifications": 0,
+    "Deletions": 2
+  },
+  "Stock": {
+    "Additions": 62,
+    "Modifications": 1,
+    "Deletions": 7
+  },
+  "Wikifolios": {
+    "Additions": 2,
+    "Modifications": 0,
+    "Deletions": 85
+  },
+  "Totals": {
+    "Additions": 67,
+    "Modifications": 1,
+    "Deletions": 94
+  }
+}

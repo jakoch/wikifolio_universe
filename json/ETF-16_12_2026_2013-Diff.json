@@ -1,0 +1,17 @@
+{
+  "Additions": [
+    "LU1377382103,A2AL31,BNP  EQUITY QUALITY EUROPE,ETFs,ETFs Europa Gesamt,,,,",
+    "LU1481201611,A2DHWH,BNPPE.-E.QA.EU.UEDEO,ETFs,ETFs Europa Gesamt,,,,",
+    "LU2244387887,A3CM2M,BNPPE-ESG GR.EU U.E.EOA,ETFs,ETFs Europa Gesamt,,,,"
+  ],
+  "Modifications": [],
+  "Deletions": [
+    "LU3480681058,A42SKF,YAS-SEMICON.AC. U.ETFDLA,ETFs,ETFs Branchen,,,,",
+    "LU3480680753,A42SKD,YAS-ART.INT.AC. U.ETFDLA,ETFs,ETFs Branchen,,,,"
+  ],
+  "Summary": {
+    "Additions": 3,
+    "Modifications": 0,
+    "Deletions": 2
+  }
+}
