@@ -1,0 +1,25 @@
+{
+  "Additions": [
+    "FR0000033599,906327,\"LEXIBOOK LING. 0,50\",Aktien Europa,Aktien Europa Select,,,,",
+    "FR0004045847,A0LD7X,VOYAGEURS DU MONDE   EO 1,Aktien Europa,Aktien Europa Select,,,,",
+    "GB00BLH42507,A3C8HH,\"ASHTEAD TECHNOLOGY LS-,05\",Aktien Europa,Aktien Europa Select,,,,",
+    "CA08986A1084,A41E4K,BIGHORN METALS CORP.,Aktien International,Aktien International,,,,",
+    "CA5495465059,A41H8B,LUCKY MINERALS,Aktien International,Aktien International,,,,",
+    "CA90387A1012,A3DMP7,ULTRA BRANDS LTD.,Aktien International,Aktien International,,,,",
+    "US8718291078,859121,SYSCO,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [],
+  "Deletions": [
+    "CA52729A1084,A42VQ5,LEVEL 1 METALS CORP.,Aktien International,Aktien International,,,,",
+    "US85914M1071,A2QCW6,\"STEPSTONE GROUP A DL-,001\",Aktien USA,Aktien USA Select,,,,",
+    "US87184T1016,A42PTZ,SYSCO HLDGS O.N.,Aktien USA,Aktien Dow Jones,,,,",
+    "CA65290F1080,A40KLQ,NEXTGEN DIGITAL PLATFORMS,Aktien International,Aktien International,,,,",
+    "CA90387A2002,A42GQT,ULTRA BRANDS LTD NEW,Aktien International,Aktien International,,,,",
+    "CA88106A1057,A42UT2,TERRAVIK METALS,Aktien International,Aktien International,,,,"
+  ],
+  "Summary": {
+    "Additions": 7,
+    "Modifications": 0,
+    "Deletions": 6
+  }
+}
