@@ -1,0 +1,28 @@
+{
+  "Additions": [
+    "IE0007UPSEA3,A3D8E0,ISHSV IBD26TDLC DLD,ETFs,ETFs Sonstige Bonds,,,,",
+    "IE000BWITBP9,A3D8E1,ISHSV IBD26TDLC DLA,ETFs,ETFs Sonstige Bonds,,,,",
+    "IE000SIZJ2B2,A3D8E3,ISHSV IBD26TEOC EOD,ETFs,ETFs Europa Bonds,,,,",
+    "IE000WA6L436,A3EHAJ,ISHSV IBD26TEOC ()EOA,ETFs,ETFs Europa Bonds,,,,",
+    "XS3388190053,A4AU55,LEVERAGE SHARES ETP,ETFs,sonstige ETFs,,,,"
+  ],
+  "Modifications": [],
+  "Deletions": [
+    "IE0001Z91FY3,A42HZH,VA.ACDLHYCBE DLD,ETFs,ETFs Sonstige Bonds,,,,",
+    "IE000VMTCAJ6,ETF04A,AM.ETF2 EMEQ DLA,ETFs,ETFs Emerging Markets,,,,",
+    "IE00BLB2GT26,A3DGQC,IS3-ISH.MOD.P.U.E.HGD(DLA,ETFs,sonstige ETFs,,,,",
+    "IE0004DOXNW4,A42JDV,ISH2-EOG.BDACE EOA,ETFs,ETFs Sonstige Bonds,,,,",
+    "XS3570712912,A4AYVN,LEVERAGE SHARES ETP,ETFs,sonstige ETFs,,,,",
+    "IE000HIHKYJ1,A41MY5,I7-SP 500 TOP20 DLD,ETFs,ETFs Nordamerika,,,,",
+    "IE0008JY19B2,A42B62,VA-V.AC EUR CBE EOD,ETFs,ETFs Sonstige Bonds,,,,",
+    "IE000JEZ2VB3,A41MY8,ISHS2MEQDADV HGDLSD,ETFs,ETFs Europa Gesamt,,,,",
+    "IE000Y72CV05,A42JDU,ISH2-EOG.BDACE EOD,ETFs,ETFs Sonstige Bonds,,,,",
+    "IE0004NSES78,A42HZG,VA.ACDLHYCBE DLA,ETFs,ETFs Sonstige Bonds,,,,",
+    "IE000Y090178,A42B63,VA-V.AC EUR CBE EOA,ETFs,ETFs Sonstige Bonds,,,,"
+  ],
+  "Summary": {
+    "Additions": 5,
+    "Modifications": 0,
+    "Deletions": 11
+  }
+}
