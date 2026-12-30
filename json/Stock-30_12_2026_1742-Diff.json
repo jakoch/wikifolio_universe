@@ -1,0 +1,37 @@
+{
+  "Additions": [
+    "FR0014010QE1,A41BS1,\"HOPIUM S.A.        EO-,80\",Aktien Europa,Aktien Europa Select,,,,",
+    "CA11285B1085,A40WAG,BROOKFIELD RENEW.CL.A SV,Aktien International,Aktien International,,,,",
+    "US9222801022,A1XELT,\"VARONIS SYSTEMS   DL-,001\",Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX"
+    },
+    {
+      "Original": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien DAX",
+      "Current": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien MDAX"
+    },
+    {
+      "Original": "DE000A12UPJ7,A12UPJ,VANEA AG INH O.N.,Aktien Deutschland,Aktien Sonstige,,,,",
+      "Current": "DE000A12UPJ7,A12UPJ,PAL NEXT AG INH O.N.,Aktien Deutschland,Aktien Sonstige,,,,"
+    },
+    {
+      "Original": "DE000A3E00M1,A3E00M,IONOS GROUP SE NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000A3E00M1,A3E00M,IONOS GROUP SE NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX"
+    }
+  ],
+  "Deletions": [
+    "CA11284G1081,A42MK6,BRKFLD RENEW.SBVT A,Aktien International,Aktien International,,,,",
+    "JP3130720000,A3DNHH,EDP CORPORATION,Aktien International,Aktien International,,,,",
+    "CA29872T3082,A42WDR,EURO MANGANESE INC.,Aktien International,Aktien International,,,,",
+    "FR001401ATE9,A42TVE,\"HOPIUM S.A.   EO-,001\",Aktien Europa,Aktien Europa Select,,,,",
+    "US78397Q2084,A42VYH,SES AI CORP. AO.N.,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Summary": {
+    "Additions": 3,
+    "Modifications": 4,
+    "Deletions": 5
+  }
+}
