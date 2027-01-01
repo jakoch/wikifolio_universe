@@ -1,0 +1,27 @@
+{
+  "Additions": [
+    "AU000000AUZ8,A0BLDP,AUSTRALIAN MINES LTD.,Aktien International,Aktien International,,,,",
+    "US57060D1081,A0B897,MARKETAXESS HOLDINGS INC.,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX",
+      "Current": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX"
+    },
+    {
+      "Original": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien DAX",
+      "Current": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien MDAX"
+    }
+  ],
+  "Deletions": [
+    "NO0010892359,A2QD5A,\"HYDROGEN PRO ASA NK -,02\",Aktien Europa,Aktien Europa Select,,,,",
+    "AU000000CMW8,A0ESJ6,CROMWELL PTY GP STPLD SEC,Aktien International,Aktien International,,,,",
+    "AU0000512378,A42W7F,FIRST SCANDIUM LTD.,Aktien International,Aktien International,,,,",
+    "LI0514446843,A2PX8U,CANSOUL-HAN SEOD,Fonds,Fonds Aktien,,,,"
+  ],
+  "Summary": {
+    "Additions": 2,
+    "Modifications": 2,
+    "Deletions": 4
+  }
+}

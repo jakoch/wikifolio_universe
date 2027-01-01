@@ -1,0 +1,34 @@
+{
+  "Additions": [
+    "ES0172708234,A1W97D,\"GR.EZENTIS SA  EO-,00013\",Aktien Europa,Aktien Europa Select,,,,",
+    "CA6279311089,A426XC,MUSTANG ENER O.N.,Aktien International,Aktien International,,,,",
+    "DE0002605557,260555,BAVARIA INDS GRP   O.N.,Aktien Deutschland,Aktien Sonstige,,,,",
+    "DE0005199905,519990,LUDW.BECK A.RATHAUSECK,Aktien Deutschland,Aktien Sonstige,,,,",
+    "DE000A0KEXC7,A0KEXC,VECTRON SYSTEMS      O.N.,Aktien Deutschland,Aktien Sonstige,,,,",
+    "DE000A2NB7S2,A2NB7S,TRAUMHAUS AG  INH O.N.,Aktien Deutschland,Aktien Sonstige,,,,",
+    "DE000A3E5A34,A3E5A3,PARTEC AG NA O.N.,Aktien Deutschland,Aktien Sonstige,,,,",
+    "DE000A40ESG2,A40ESG,MEDIGENE AG NA O.N.,Aktien Deutschland,Aktien Sonstige,,,,",
+    "DE000A40ZVZ1,A40ZVZ,EV DIGITAL INVEST KONV.,Aktien Deutschland,Aktien Sonstige,,,,",
+    "DE000A41YEV7,A41YEV,DATAGROUP SE NA. O.N.,Aktien Deutschland,Aktien Sonstige,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE0006305006,630500,DEUTZ AG O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE0006305006,630500,DEUTZ AG O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX"
+    },
+    {
+      "Original": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX"
+    }
+  ],
+  "Deletions": [
+    "CA6279312079,A42W19,MUSTANG ENER O.N.,Aktien International,Aktien International,,,,",
+    "ES0172708598,A42W83,\"GR.EZENTIS SA  EO-,012941\",Aktien Europa,Aktien Europa Select,,,,",
+    "ES0142090077,A42KZ8,\"OBRASCON INH.     EO 0,25\",Aktien Europa,Aktien Europa Select,,,,"
+  ],
+  "Summary": {
+    "Additions": 10,
+    "Modifications": 2,
+    "Deletions": 3
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Additions": [
+    "GB00BYZJ7G42,A2AGW0,\"HARWORTH GROUP PLC LS-,10\",Aktien Europa,Aktien Europa Select,,,,",
+    "BMG0171K1018,A12EAP,ALIBABA HLTH INFO.T.HD-01,Aktien International,Aktien International,,,,",
+    "BMG420981224,882513,\"GUOCO GRP LTD      DL-,50\",Aktien International,Aktien International,,,,",
+    "KYG382681016,A417ZB,GEN.ESSENTIALS GR.CL.A,Aktien USA,Aktien USA Select,,,,",
+    "KYG7733R1020,A3E1JW,\"RYDE GRP LTD A   DL-,0002\",Aktien USA,Aktien USA Select,,,,",
+    "DE0005492276,549227,GIEAG IMMOB.AG,Aktien Deutschland,Aktien Sonstige,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE0005550636,555063,DRAEGERWERK VZO O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE0005550636,555063,DRAEGERWERK VZO O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien TECDAX"
+    },
+    {
+      "Original": "DE0006602006,660200,GEA GROUP AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien DAX",
+      "Current": "DE0006602006,660200,GEA GROUP AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien MDAX"
+    },
+    {
+      "Original": "DE000A0Z2ZZ5,A0Z2ZZ,FREENET AG NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000A0Z2ZZ5,A0Z2ZZ,FREENET AG NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX"
+    }
+  ],
+  "Deletions": [
+    "KYG382681271,A42UT4,\"GEN.ESS. A DL -,000000397\",Aktien USA,Aktien USA Select,,,,",
+    "LU1984221009,DWS215,DWS I.-ESG GEME LDEOD,Fonds,Fonds Aktien,,,,"
+  ],
+  "Summary": {
+    "Additions": 6,
+    "Modifications": 3,
+    "Deletions": 2
+  }
+}

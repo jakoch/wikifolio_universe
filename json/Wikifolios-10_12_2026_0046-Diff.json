@@ -1,0 +1,16 @@
+{
+  "Additions": [
+    "DE000LS9V102,LS9V10,AK WealthInvest,sonstige Anlagezertifikate,wikifolio-Zertifikate mit Hebelprodukten,,,,",
+    "DE000LS9V1P5,LS9V1P,JI-MARS-BALANCED-ASSET-HEDGE-V25,sonstige Anlagezertifikate,wikifolio-Zertifikate mit Hebelprodukten,,,,",
+    "DE000LS9V2D9,LS9V2D,JI-MARS-LOW-VOLA-HEDGE-V05,sonstige Anlagezertifikate,wikifolio-Zertifikate mit Hebelprodukten,,,,",
+    "DE000LS9VRS7,LS9VRS,Momentum Engine,sonstige Anlagezertifikate,wikifolio-Zertifikate mit Hebelprodukten,,,,",
+    "DE000LS9RRC9,LS9RRC,Global Stock Picking Tobinvest,sonstige Anlagezertifikate,wikifolio-Zertifikate ohne Hebelprodukte,,,,"
+  ],
+  "Modifications": [],
+  "Deletions": [],
+  "Summary": {
+    "Additions": 5,
+    "Modifications": 0,
+    "Deletions": 0
+  }
+}

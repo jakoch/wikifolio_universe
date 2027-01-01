@@ -1,0 +1,43 @@
+{
+  "Additions": [
+    "GB00BNKT5L33,A403SD,CAPRICORN ENERGY,Aktien Europa,Aktien Europa Select,,,,",
+    "IT0005709909,A41Z1Q,TREVI-FIN. INDUSTR.,Aktien Europa,Aktien Europa Select,,,,",
+    "CA88909Q1090,A41FAD,TOKENWELL PLATFORMS O.N.,Aktien International,Aktien International,,,,",
+    "US92511X1063,A42TMH,\"VERSA BANCORP    DL-,0001\",Aktien International,Aktien International,,,,",
+    "KYG286871127,A41YYC,DIGINEX LTD       O.N.,Aktien USA,Aktien USA Select,,,,",
+    "US6907321029,904611,OWENS + MINOR        DL 2,Aktien USA,Aktien USA Select,,,,",
+    "US7561581015,A0YCXM,REAVES UTILITY INC. SBI,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX",
+      "Current": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX"
+    }
+  ],
+  "Deletions": [
+    "US9267113002,A40KCG,\"QUANTUM X LABS  DL -,0001\",Aktien USA,Aktien USA Select,,,,",
+    "CA55293N1096,A4081S,MDA SPACE LTD.,Aktien USA,Aktien USA Select,,,,",
+    "US64118P1093,A0LFEH,\"NETLIST INC.     DL -,001\",Aktien USA,Aktien USA Select,,,,",
+    "BMG93A5A1010,A40ANH,VIKING HLDGS LTD  O.N.,Aktien USA,Aktien USA Select,,,,",
+    "US02451V3096,A3EGXN,AMERICAN BAT.TECH.CO. NEW,Aktien USA,Aktien USA Select,,,,",
+    "CA88909Q2080,A42VDL,TOKENWELL PLATFORMS O.N.,Aktien International,Aktien International,,,,",
+    "US8342122012,A418FX,SOLIDION TECHNOLOGY INC.,Aktien USA,Aktien USA Select,,,,",
+    "US8361001071,A3DGJK,\"SOUNDHOUND AI A  DL -,001\",Aktien USA,Aktien USA Select,,,,",
+    "CA04058A1003,A42T2N,ARIZONA STAND.COP. O.N.,Aktien International,Aktien International,,,,",
+    "KYG286871200,A42TVK,DIGINEX O.N.,Aktien USA,Aktien USA Select,,,,",
+    "DE000A0RAD42,A0RAD4,ANTECEDO INDEPEND. INV. A,Fonds,Fonds Aktien,,,,",
+    "US82537J1088,A41EEL,SHOULDER INNOVATIONS INC.,Aktien USA,Aktien USA Select,,,,",
+    "US3493811034,A41GD8,FIGURE TECHN.SOL. CL.A ON,Aktien USA,Aktien USA Select,,,,",
+    "US80349A2087,A1C34N,SARATOGA INVESTMENT NEW,Aktien USA,Aktien USA Select,,,,",
+    "CA55025J1030,A427W4,LUM.MET.COR. O.N.,Aktien International,Aktien International,,,,",
+    "US02156V1098,A3CUTU,\"OKLO INC. A      DL-,0001\",Aktien USA,Aktien USA Select,,,,",
+    "US55658T1051,A4274E,MADISON AIR SOLUT. A O.N.,Aktien USA,Aktien USA Select,,,,",
+    "US26853E1029,A2PWWB,EHANG HLDGS(SP.ADR)1/2,Aktien International,Aktien International,,,,",
+    "US4202011056,A42BX1,HAWKEYE 360 INC. A O.N.,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Summary": {
+    "Additions": 7,
+    "Modifications": 1,
+    "Deletions": 19
+  }
+}

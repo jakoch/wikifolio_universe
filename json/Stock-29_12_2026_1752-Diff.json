@@ -1,0 +1,30 @@
+{
+  "Additions": [
+    "NO0010892359,A2QD5A,\"HYDROGEN PRO ASA NK -,02\",Aktien Europa,Aktien Europa Select,,,,",
+    "CA7800171091,A41TVD,ROXMORE RESOURCES INC.,Aktien International,Aktien International,,,,",
+    "CA88646L1085,A3CYS9,TIDEWATER RENEWABLES LTD,Aktien International,Aktien International,,,,",
+    "US60458C1045,A3EQWL,MIRA PHARMACEUTICALS INC.,Aktien USA,Aktien USA Select,,,,",
+    "US74584P3010,A3DWEE,\"PULMATRIX INC.   DL-,0001\",Aktien USA,Aktien USA Select,,,,",
+    "US7580754023,905851,\"REDWOOD TRUST      DL-,01\",Aktien USA,Aktien USA Select,,,,",
+    "US78397Q1094,A3DEJZ,\"SES AI CORP. A   DL-,0001\",Aktien USA,Aktien USA Select,,,,",
+    "DE0008435967,843596,NUERNBERGER BET.AG VNA,Aktien Deutschland,Aktien Sonstige,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien DAX"
+    },
+    {
+      "Original": "DE000A3E00M1,A3E00M,IONOS GROUP SE NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE000A3E00M1,A3E00M,IONOS GROUP SE NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX"
+    }
+  ],
+  "Deletions": [
+    "US7509401086,A418V9,RALLIANT CORP.,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Summary": {
+    "Additions": 8,
+    "Modifications": 2,
+    "Deletions": 1
+  }
+}

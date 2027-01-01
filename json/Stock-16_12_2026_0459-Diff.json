@@ -1,0 +1,32 @@
+{
+  "Additions": [
+    "CA02377G2045,A3EQAF,AMERICAN AIRES INC. NEW,Aktien International,Aktien International,,,,",
+    "CA09076M2004,A41C58,BIOVAXYS TECHNOLOGY CORP.,Aktien International,Aktien International,,,,",
+    "CA21750Y2024,A41C59,COPPER LAKE RES LTD,Aktien International,Aktien International,,,,",
+    "CA84652L2075,A3EQSN,SPARK ENERGY MINER. INC.,Aktien International,Aktien International,,,,",
+    "CA88908E1079,A3EE4R,TOGGLE3D AI INC.,Aktien International,Aktien International,,,,",
+    "MHY621321089,A1JY36,NAVIGATOR HLDGS LTD,Aktien USA,Aktien USA Select,,,,",
+    "US5949728878,A3DPFV,STRATEGY INC.    PRF.SE.A,Aktien USA,Aktien USA Select,,,,",
+    "DE000A1TNMM9,A1TNMM,CENTROTHERM INTL O.N.,Aktien Deutschland,Aktien Sonstige,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX"
+    }
+  ],
+  "Deletions": [
+    "CA66190A1084,A42VBG,NORTH SHIELD MIN. LTD.,Aktien International,Aktien International,,,,",
+    "US53933L2034,A3EVJF,SOUND GR. SP.ADR/200 NEW,Aktien USA,Aktien USA Select,,,,",
+    "US00774R1041,A3CNFE,AEGEAN AIRL.SP.ADR / 2,Aktien Europa,Aktien Europa Select,,,,",
+    "US8814541020,A41G75,TERRESTRIAL ENERGY A O.N.,Aktien USA,Aktien USA Select,,,,",
+    "CA7059171024,A42LW1,PELICAN AI CORP. O.N.,Aktien International,Aktien International,,,,",
+    "AU0000070195,A3EGG0,NYRADA INC. CDI,Aktien International,Aktien International,,,,",
+    "CA21873W2085,A42Q3C,CORE CRITICAL METALS 26,Aktien International,Aktien International,,,,"
+  ],
+  "Summary": {
+    "Additions": 8,
+    "Modifications": 1,
+    "Deletions": 7
+  }
+}

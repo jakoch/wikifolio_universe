@@ -1,0 +1,24 @@
+{
+  "Additions": [
+    "GB0004536594,905598,ADVANCED MED.SO.GRP LS-05,Aktien Europa,Aktien Europa Select,,,,",
+    "NO0010892359,A2QD5A,\"HYDROGEN PRO ASA NK -,02\",Aktien Europa,Aktien Europa Select,,,,",
+    "SE0017084361,A3C82B,VIVA WINE GROUP AB,Aktien Europa,Aktien Europa Select,,,,",
+    "CA04336A1049,A3DVMC,ARWAY CORP.,Aktien International,Aktien International,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX",
+      "Current": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX"
+    },
+    {
+      "Original": "DE0006305006,630500,DEUTZ AG O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE0006305006,630500,DEUTZ AG O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX"
+    }
+  ],
+  "Deletions": [],
+  "Summary": {
+    "Additions": 4,
+    "Modifications": 2,
+    "Deletions": 0
+  }
+}

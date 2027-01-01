@@ -1,0 +1,43 @@
+{
+  "Additions": [
+    "GB0003081246,919028,\"ELECO PLC          LS-,01\",Aktien Europa,Aktien Europa Select,,,,",
+    "GB00B7LHJ340,A1JZZA,PHOENIX GL.RES.CONS.LS-10,Aktien Europa,Aktien Europa Select,,,,",
+    "CA72942L4001,A40A8Z,PLURILOCK SECURITY INC.,Aktien International,Aktien International,,,,",
+    "AT0000913942,974145,SCHOELLERBANK ETH.AKT. A,Fonds,Fonds Aktien,,,,",
+    "DE000A0RHE28,A0RHE2,WBG S.+M.DTL R,Fonds,Fonds Aktien,,,,",
+    "DE000A117YJ3,A117YJ,APO MEDICAL BALANCE R,Fonds,Fonds Aktien,,,,",
+    "US1897632048,A41UNJ,CO-DIAGNOSTICS   NEW O.N.,Aktien USA,Aktien USA Select,,,,",
+    "US2312694084,A42DTL,\"CURIS INC.    NEW DL -,01\",Aktien USA,Aktien USA Select,,,,",
+    "US5679081084,914727,\"MARINEMAX         DL-,001\",Aktien USA,Aktien USA Select,,,,",
+    "US5880561015,985284,MERCER INTL INC.     DL 1,Aktien USA,Aktien USA Select,,,,",
+    "US83368E2000,A0RBSN,\"SOCKET MOBILE NEW DL-,001\",Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX",
+      "Current": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX"
+    },
+    {
+      "Original": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien DAX",
+      "Current": "DE0006070006,607000,HOCHTIEF AG,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien DAX,Aktien Deutschland,Aktien MDAX"
+    },
+    {
+      "Original": "DE000A0Z2ZZ5,A0Z2ZZ,FREENET AG NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000A0Z2ZZ5,A0Z2ZZ,FREENET AG NA O.N.,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX"
+    }
+  ],
+  "Deletions": [
+    "US34385P2074,A42QTS,STANDARD BIOTOOLS NEW,Aktien USA,Aktien USA Select,,,,",
+    "US1897633038,A42NY3,\"CO-DIAGNOSTICS    DL-,001\",Aktien USA,Aktien USA Select,,,,",
+    "GB00BVMJ3D50,A42KUZ,\"GFINITY PLC     LS -,05\",Aktien Europa,Aktien Europa Select,,,,",
+    "CA73933V2093,A42QDF,POWERBANK CORP.  NEW O.N.,Aktien USA,Aktien USA Select,,,,",
+    "FI4000603345,A42HDN,WISA GROUP OYJ O.N.,Aktien Europa,Aktien Europa Select,,,,",
+    "US7843051043,939072,\"H2O AMERICA      DL 3,125\",Aktien USA,Aktien USA Select,,,,",
+    "MHY2001C1012,A416JK,COSTAMARE BULKERS HLDGS,Aktien USA,Aktien USA Select,,,,"
+  ],
+  "Summary": {
+    "Additions": 11,
+    "Modifications": 3,
+    "Deletions": 7
+  }
+}

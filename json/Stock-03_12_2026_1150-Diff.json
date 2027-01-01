@@ -1,0 +1,30 @@
+{
+  "Additions": [
+    "ZAE000156253,A1JX9Q,\"CURRO HLDGS LTD RC-,00001\",Aktien Europa,Aktien Europa Select,,,,",
+    "CA2986011054,A42CF1,EUREKA METALS,Aktien International,Aktien International,,,,",
+    "CA4707481046,A2DUKS,JAMIESON WELLNESS INC.,Aktien International,Aktien International,,,,",
+    "CA66987E2069,905542,NOVAGOLD RES,Aktien International,Aktien International,,,,",
+    "US22304D2071,A2DPX5,COVESTRO AG SP.ADR 1/2,Aktien International,Aktien International,,,,",
+    "US71535D1063,A2PLTK,\"PERSONALIS INC. DL-,001\",Aktien USA,Aktien USA Select,,,,",
+    "DE0005110001,511000,ALL FOR ONE GROUP NA O.N.,Aktien Deutschland,Aktien Sonstige,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX",
+      "Current": "DE000A2NB601,A2NB60,JENOPTIK AG  NA O.N.,Aktien Deutschland,Aktien TECDAX,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien TECDAX"
+    },
+    {
+      "Original": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien MDAX,Aktien Deutschland,Aktien SDAX",
+      "Current": "DE000DWS1007,DWS100,DWS GROUP GMBH+CO.KGAA ON,Aktien Deutschland,Aktien Sonstige,Aktien Deutschland,Aktien SDAX,Aktien Deutschland,Aktien MDAX"
+    }
+  ],
+  "Deletions": [
+    "CA2986012045,A42RA5,EUREKA METALS,Aktien International,Aktien International,,,,",
+    "AU0000361909,A40V7E,AMPLITUDE ENERGY,Aktien International,Aktien International,,,,"
+  ],
+  "Summary": {
+    "Additions": 7,
+    "Modifications": 2,
+    "Deletions": 2
+  }
+}

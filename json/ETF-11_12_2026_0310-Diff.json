@@ -1,0 +1,19 @@
+{
+  "Additions": [
+    "LU3334220699,A42ADZ,IMGP SIR.AB.RE. RHPPRUEDL,ETFs,sonstige ETFs,,,,"
+  ],
+  "Modifications": [
+    {
+      "Original": "XS2399364152,A3GWCW,LEVERAGE SHARES 5XQQQ ETP,ETFs,ETFs Nordamerika,,,,",
+      "Current": "XS2399364152,A3GWCW,LEVERAGE SHARES 5XQQQ ETP,ETFs,sonstige ETFs,,,,"
+    }
+  ],
+  "Deletions": [
+    "IE000B92KXM1,ETF390,AEI-AMSCIAIIUE DLA,ETFs,ETFs Welt,,,,"
+  ],
+  "Summary": {
+    "Additions": 1,
+    "Modifications": 1,
+    "Deletions": 1
+  }
+}
